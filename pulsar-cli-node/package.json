@@ -14,8 +14,8 @@
     "tsconfig.json"
   ],
   "scripts": {
-    "build": "esbuild src/main.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/main.cjs --banner:js=\"#!/usr/bin/env node\"",
-    "build:dev": "esbuild src/main.ts --bundle --platform=node --target=node20 --format=cjs --outfile=dist/main.cjs --sourcemap",
+    "build": "esbuild src/main.ts --bundle --platform=node --target=node20 --format=cjs --external:@fails-components/webtransport-transport-http3-quiche --outfile=dist/main.cjs --banner:js=\"#!/usr/bin/env node\"",
+    "build:dev": "esbuild src/main.ts --bundle --platform=node --target=node20 --format=cjs --external:@fails-components/webtransport-transport-http3-quiche --outfile=dist/main.cjs --sourcemap",
     "typecheck": "tsc --noEmit",
     "test": "node --test --import tsx src/__tests__/protocol.test.ts src/__tests__/git.test.ts src/__tests__/ws-client.test.ts src/__tests__/skillify.test.ts src/__tests__/webdav.test.ts src/__tests__/wormhole.test.ts"
   },
